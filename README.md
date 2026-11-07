@@ -13,15 +13,14 @@ https://yagizkoryurek.itch.io/vampire-survivors-clone
 ### Character Selection
 ![Character Selection](character-selection-v261.png)
 
+### Gameplay & HUD
+![Gameplay HUD](gameplay-hud-v261.png)
+
 ### Boss Battle
 ![Boss Battle](boss-battle-v261.png)
 
 ### Level Up System
 ![Level Up](level-up-v261.png)
-
-### Gameplay & HUD
-![Gameplay HUD](gameplay-hud-v261.png)
-
 
 # 🧛 Vampire Survivors Clone
 
