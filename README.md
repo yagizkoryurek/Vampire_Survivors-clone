@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="gameplay.gif" width="900">
+  <img src="gameplay-v261.gif" width="900">
 </p>
 🎮 Play & Download:
 https://yagizkoryurek.itch.io/vampire-survivors-clone
@@ -8,19 +8,19 @@ https://yagizkoryurek.itch.io/vampire-survivors-clone
 ## Screenshots
 
 ### Main Menu
-![Main Menu](screenshot1.png)
+![Main Menu](main-menu-v261.png)
 
 ### Character Selection
-![Character Selection](screenshot2.png)
+![Character Selection](character-selection-v261.png)
 
 ### Boss Battle
-![Boss Battle](screenshot3.png)
+![Boss Battle](boss-battle-v261.png)
 
 ### Level Up System
-![Level Up](screenshot4.png)
+![Level Up](level-up-v261.png)
 
-### Combat Gameplay
-![Combat](screenshot5.png)
+### Gameplay & HUD
+![Gameplay HUD](gameplay-hud-v261.png)
 
 
 # 🧛 Vampire Survivors Clone
